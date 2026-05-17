@@ -1,0 +1,31 @@
+0:09:57 Tab41 StartNav266 #typed
+0:09:57 Tab41 FinishNav266 ERR_ABORTED
+0:09:57 Tab41 StartNav267 #typed
+0:09:57 Tab41 FinishNav267 ERR_ABORTED
+0:09:57 Tab41 StartNav268 #typed
+0:09:57 Tab41 FinishNav268 ERR_ABORTED
+0:09:57 Tab41 StartNav269 #typed
+0:09:57 Tab41 FinishNav269 ERR_ABORTED
+0:09:57 Tab41 StartNav270 #typed
+0:09:57 Tab41 FinishNav270 ERR_ABORTED
+0:09:57 Tab41 StartNav271 #typed
+0:09:57 Tab41 FinishNav271 ERR_ABORTED
+0:09:57 Tab41 StartNav272 #typed
+0:09:57 Tab41 FinishNav272 ERR_ABORTED
+0:09:57 Tab41 StartNav273 #typed
+0:09:57 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
+0:09:57 Browser41 Close Tab41 at 0
+0:09:57 Tab41 FinishNav273 ERR_ABORTED
+0:09:57 Tab41 WebContentsDestroyed
+0:09:57 Microsoft.UnloadController.TabStripEmpty
+0:09:57 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+0:09:57 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+0:09:57 Microsoft.Shutdown.OnWindowClosing
+0:09:57 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+0:09:57 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+0:09:57 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
+0:09:57 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
+0:09:57 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+0:09:57 Widget Closed: BrowserWidget
+0:09:57 Microsoft.Browser_Removed
+0:39:03 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
